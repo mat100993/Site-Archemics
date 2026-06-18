@@ -1,0 +1,242 @@
+{
+  "catalogue": {
+    "title": "Laundry Solution Proposal",
+    "subtitle": "For The Oberoi",
+    "company": "Archemics Ltd",
+    "contact": {
+      "phone": "5428-9225",
+      "email": "guillaume.cassadin@archemics.mu",
+      "name": "Guillaume Cassadin"
+    },
+    "machines": {
+      "capacity_65kg": 2,
+      "capacity_20kg": 1,
+      "total_capacity": 150
+    }
+  },
+  "products": [
+    {
+      "id": "LP1",
+      "name": "Pre-Wash Boost",
+      "price_rs": 1100,
+      "usage": "Pre-wash",
+      "certifications": ["ISO"],
+      "description": "Powerful stain remover and alkaline builder",
+      "technical": {
+        "type": "Concentrated fully built laundry alkali",
+        "alkalinity": "27-30%",
+        "dosage": "3-12 ml/kg of dry linen",
+        "temperature": "Effective at low temperatures",
+        "benefits": [
+          "High soil removal properties",
+          "Complete solubility even at low temperatures",
+          "Compatible with all soaps and detergents",
+          "Surfactants ultimately biodegradable"
+        ],
+        "fabric_compatibility": "All types",
+        "sustainability": "Biodegradable surfactants, recyclable packaging",
+        "pot_life": "2 years",
+        "manufacturing": "ISO 22716 GMP, ISO 9001, ISO 45001, ISO 14001"
+      }
+    },
+    {
+      "id": "LP2",
+      "name": "Main Wash Detergent",
+      "price_rs": 3580,
+      "usage": "Main wash",
+      "certifications": ["AISE", "ISO"],
+      "description": "High-performance detergent for all linen types",
+      "technical": {
+        "type": "Concentrated laundry detergent",
+        "ph": "7.0-8.0",
+        "viscosity": "60-100 cps",
+        "dosage": "1-5 ml/kg dry load",
+        "benefits": [
+          "Blend of surfactants and builders",
+          "Superior soil removal",
+          "Whitener keeps colors bright and vivid",
+          "Water-soluble, higher efficiency",
+          "No hard ballast substances"
+        ],
+        "fabric_compatibility": "All washable fabrics",
+        "sustainability": "Phosphate free, biodegradable, IFRA compliant fragrance",
+        "pot_life": "2 years",
+        "manufacturing": "ISO 22716 GMP, ISO 9001, ISO 45001, ISO 14001"
+      }
+    },
+    {
+      "id": "LP3",
+      "name": "Bleach / Oxy Peroxide",
+      "price_rs": 1645,
+      "usage": "Wash cycle",
+      "certifications": ["ISO"],
+      "description": "Effective whitening agent and stain remover",
+      "technical": {
+        "type": "Peroxide based liquid stain remover and bleach",
+        "ph": "Acidic",
+        "dosage": "1-6 ml/kg of linen",
+        "temperature": "Most effective at temperatures > 60°C",
+        "stain_removal": [
+          "Grease, protein & plant-based stains",
+          "Mildew, blood, berry & fruit stains",
+          "Vegetable stains, dye-transfer stains"
+        ],
+        "benefits": [
+          "Fabrics go brighter",
+          "All new whites",
+          "Stain remover solution",
+          "Remove sweat stains",
+          "Odor/oil stain remover",
+          "Cleans the washer"
+        ],
+        "fabric_compatibility": "All types",
+        "sustainability": "Low-toxicity ingredients, recyclable packaging",
+        "pot_life": "2 years",
+        "manufacturing": "ISO 22716 GMP, ISO 9001, ISO 45001, ISO 14001"
+      }
+    },
+    {
+      "id": "LP4",
+      "name": "Emulsifier",
+      "price_rs": 3340,
+      "usage": "Pre-wash",
+      "certifications": ["AISE", "ISO"],
+      "description": "Luxurious fabric softener and emulsifier",
+      "technical": {
+        "type": "Highly concentrated, solvent-based detergent-emulsifier",
+        "sg": "0.90±0.01",
+        "dosage": "2-8 ml per kg of dry weight",
+        "temperature": "Longest permitted time at 60°C",
+        "benefits": [
+          "Disperses oil into small particles",
+          "Advanced formula quickly penetrates soils",
+          "Removes grease, fats and proteinaceous stains",
+          "Safe on all types of fabrics",
+          "Ideal for cleaning tough stains"
+        ],
+        "fabric_compatibility": "All types",
+        "sustainability": "Low-toxicity ingredients, recyclable packaging",
+        "pot_life": "2 years",
+        "manufacturing": "ISO 22716 GMP, ISO 9001, ISO 45001, ISO 14001"
+      }
+    },
+    {
+      "id": "LP5",
+      "name": "Softener",
+      "price_rs": 1200,
+      "usage": "Final rinse",
+      "certifications": ["AISE", "ISO"],
+      "description": "Luxurious fabric softener",
+      "technical": {
+        "type": "Fabric softener and freshener",
+        "ph": "2.0-4.0",
+        "viscosity": "60-100 cps",
+        "dosage": "1-3 ml per 1 kg of dry fabric",
+        "application": "Put softener into drawer before wash cycle",
+        "benefits": [
+          "Conditions to prevent stretching, fading and fuzz",
+          "Long lasting freshness",
+          "Softens fabrics",
+          "Reduces more wrinkles than detergent alone",
+          "Smooth and coat fibers"
+        ],
+        "fabric_compatibility": "All types, also for hand washing",
+        "sustainability": "IFRA compliant fragrance, low-toxicity ingredients, recyclable packaging",
+        "pot_life": "2 years",
+        "manufacturing": "ISO 22716 GMP, ISO 9001, ISO 45001, ISO 14001"
+      }
+    },
+    {
+      "id": "LP6",
+      "name": "Destainer",
+      "price_rs": 1345,
+      "usage": "Pre-treatment or main wash",
+      "certifications": ["AISE", "ISO"],
+      "description": "Removes stubborn stains",
+      "technical": {
+        "type": "Concentrated acid-finishing agent",
+        "ph": "2.0-4.0",
+        "dosage": "0.5-3 ml/kg dry goods",
+        "application": "Added to final rinse",
+        "benefits": [
+          "Prevents yellowing of fabric",
+          "Neutralizes residual alkalinity",
+          "Sequestering iron traces in water",
+          "Easily biodegradable acid with pH buffer",
+          "Prevents fabric from becoming too acidic"
+        ],
+        "fabric_compatibility": "All fabrics, whites and coloureds",
+        "sustainability": "Biodegradable acid, low-toxicity ingredients, recyclable packaging",
+        "pot_life": "2 years",
+        "precautions": "Do not store in metal vessels nor pump via metal tubes",
+        "manufacturing": "ISO 22716 GMP, ISO 9001, ISO 45001, ISO 14001"
+      }
+    },
+    {
+      "id": "LP7",
+      "name": "Neutralizer",
+      "price_rs": 770,
+      "usage": "Rinse cycle",
+      "certifications": ["ISO"],
+      "description": "Neutralizes residual alkali",
+      "technical": {
+        "type": "Hypochlorite bleach destainer",
+        "appearance": "Clear yellowish liquid",
+        "ph": "9.5-12.5",
+        "chlorine_content": "6.0-7.0%",
+        "dosage": "1-8 ml/kg of linen",
+        "temperature": "Depends on wash classification",
+        "benefits": [
+          "Converts soils into colorless, soluble particles",
+          "Brightens and whitens fabrics",
+          "Removes stubborn stains",
+          "Excellent destainer for white fabrics",
+          "Easy to dose and provides good hygiene"
+        ],
+        "fabric_compatibility": "Many whites and colorfast washables (NOT wool or silks)",
+        "sustainability": "Free from Phosphates and CMR materials, AISE compliant, low-toxicity ingredients, recyclable packaging",
+        "pot_life": "6 months",
+        "precautions": "Do not mix with acids",
+        "manufacturing": "ISO 22716 GMP, ISO 9001, ISO 45001, ISO 14001"
+      }
+    }
+  ],
+  "wash_programs": {
+    "kitchen_uniforms": {
+      "products": ["LP1", "LP2", "LP4", "LP7"],
+      "description": "Heavy-soiled kitchen linens with grease and protein stains"
+    },
+    "room_towels": {
+      "products": ["LP2", "LP3", "LP5"],
+      "description": "Standard towels with moderate soiling"
+    },
+    "spa_towels": {
+      "products": ["LP2", "LP5", "LP6"],
+      "description": "Delicate spa towels requiring softness and fragrance"
+    },
+    "bed_linen": {
+      "products": ["LP2", "LP3", "LP5"],
+      "description": "Standard bed linen with light to moderate soiling"
+    },
+    "bathrobes": {
+      "products": ["LP2", "LP5", "LP6"],
+      "description": "Delicate bathrobes requiring softness"
+    },
+    "fb_linen": {
+      "products": ["LP1", "LP2", "LP4", "LP7"],
+      "description": "F&B linen with heavy staining from food and beverages"
+    },
+    "guest_laundry": {
+      "products": ["LP2", "LP3", "LP5"],
+      "description": "Guest personal laundry with varied soiling"
+    },
+    "heavy_soiled": {
+      "products": ["LP1", "LP2", "LP4", "LP7"],
+      "description": "Heavily soiled items requiring intensive cleaning"
+    },
+    "delicate_items": {
+      "products": ["LP2", "LP5", "LP6"],
+      "description": "Delicate fabrics requiring gentle care"
+    }
+  }
+}
